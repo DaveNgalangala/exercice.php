@@ -22,8 +22,8 @@ foreach($banaClass as $class ){
     $moy =  $sum / count($class['Notes']);
   
     echo $class['Nom']."  ". $moy ."\n";
-    if($gmoy < $moy){
-        $gmoy = $moy;
-    }
+    
+    if($gmoy < $moy) $gmoy = $moy;
+    
 }
     echo $gmoy;
