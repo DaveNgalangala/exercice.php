@@ -3,6 +3,9 @@
 require_once __DIR__ . '/config.php';
 require_once __DIR__ . '/fonctions.php';
 
+$titre = "Ticket de caisse";
+include __DIR__ . '/header.php';
+
 $kombo =["Sarah","Naomie","Dave"];
 
 
@@ -37,3 +40,5 @@ echo str_pad("Total TTC", 10) . str_pad(number_format($totalTTC, 2, ",", " "), 1
 
 echo prixTTC(1000) . "\n";      // taux par défaut (18 %) : 1180
 echo prixTTC(1000, 5.5) . "\n"; // taux personnalisé (5,5 %) : 1055
+
+include __DIR__ . '/footer.php';

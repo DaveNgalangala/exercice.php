@@ -2,6 +2,9 @@
 
 require_once __DIR__ . '/fonctions.php';
 
+$titre = "Moyennes de la classe";
+include __DIR__ . '/header.php';
+
 $banaClass = [
     [
         "Nom" => "Ngalangala",
@@ -30,3 +33,5 @@ foreach ($banaClass as $eleve) {
 }
 
 echo "Meilleure moyenne : " . round($gmoy, 2) . " (" . mention($gmoy) . ")\n";
+
+include __DIR__ . '/footer.php';
