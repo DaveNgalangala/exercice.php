@@ -2,6 +2,8 @@ Dave NGALANGALA
 
 Ce dépôt rassemble mes exercices PHP et suit mon apprentissage.
 
+Dépôt : https://github.com/DaveNgalangala/exercice.php
+
 
 
 ## Mes fonctions (fonctions.php)
