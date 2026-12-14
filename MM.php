@@ -1,28 +1,6 @@
 <?php
 
-function moyenne(array $notes): float
-{
-    if (count($notes) === 0) {
-        return 0.0;
-    }
-
-    return array_sum($notes) / count($notes);
-}
-
-function mention(float $moyenne): string
-{
-    if ($moyenne <= 10) {
-        return "Insuffisant";
-    } elseif ($moyenne <= 12) {
-        return "Passable";
-    } elseif ($moyenne <= 14) {
-        return "Assez bien";
-    } elseif ($moyenne <= 16) {
-        return "Bien";
-    } else {
-        return "Très bien";
-    }
-}
+require_once __DIR__ . '/fonctions.php';
 
 $banaClass = [
     [

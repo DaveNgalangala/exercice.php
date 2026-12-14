@@ -1,14 +1,6 @@
 <?php
 
-function demanderOuiNon(string $question): bool
-{
-    do {
-        echo $question . " (o/n) : ";
-        $reponse = strtolower(trim((string) fgets(STDIN)));
-    } while ($reponse !== "o" && $reponse !== "n");
-
-    return $reponse === "o";
-}
+require_once __DIR__ . '/fonctions.php';
 
 if (demanderOuiNon("Veux-tu continuer ?")) {
     echo "Tu as répondu oui.\n";

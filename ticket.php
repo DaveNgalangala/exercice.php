@@ -1,11 +1,6 @@
 <?php
 
-
-
-function direBonjour(string $prenom): string
-{
-    return "Bonjour, " . $prenom . " !";
-}
+require_once __DIR__ . '/fonctions.php';
 
 $kombo =["Sarah","Naomie","Dave"];
 
@@ -28,11 +23,6 @@ for($i = 0; $i < count($kombo); $i++){
 
 
 
-
-function prixTTC(float $ht, float $taux = 18): float
-{
-    return $ht * (1 + $taux / 100);
-}
 
 echo prixTTC(1000) . "\n";      // taux par défaut (18 %) : 1180
 echo prixTTC(1000, 5.5) . "\n"; // taux personnalisé (5,5 %) : 1055
