@@ -1,6 +1,6 @@
 Dave NGALANGALA 
 
-Ce dépôt suit mon apprentissage du PHP.
+Ce dépôt rassemble mes exercices PHP et suit mon apprentissage.
 
 
 
