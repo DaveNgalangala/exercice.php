@@ -15,4 +15,15 @@ if (in_array("riz", $liste)) {
 
 
 $resultat = implode(", ", $liste);
-echo $resultat; 
+echo $resultat;
+
+// Ce fichier n'existe pas : include affiche un avertissement mais le script continue
+include __DIR__ . '/fichier_inexistant.php';
+
+echo "\nLe script continue après l'include raté.\n";
+
+// Ce fichier n'existe pas non plus : require provoque une erreur fatale et arrête le script
+require __DIR__ . '/fichier_inexistant.php';
+
+echo "\nCette ligne ne s'affichera jamais.\n";
+
